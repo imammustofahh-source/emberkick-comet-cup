@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EMBERKICK: Comet Cup — every pass charges a flaming Comet Shot</title>
+<meta name="description" content="Original soccer game: 16 clubs, 256 named players, 12 stadiums x 3 conditions, 10 formations, 6 modes, 60 medals.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="Emberkick Comet Cup soccer game"></canvas>
+  <p id="fallback">EMBERKICK needs JavaScript and a desktop browser. WASD move, X pass, SPACE shoot, E tackle, Q switch.</p>
+</main>
+<script src="src/clubs-and-squads-data.js"></script>
+<script src="src/stadiums-weather-formations-data.js"></script>
+<script src="src/challenges-medals-drills-data.js"></script>
+<script src="src/commentary-lines.js"></script>
+<script src="src/sound-synth.js"></script>
+<script src="src/match-engine.js"></script>
+<script src="src/pitch-and-crowd-render.js"></script>
+<script src="src/hud-scoreboard-render.js"></script>
+<script src="src/screens-menu-tactics-bracket.js"></script>
+<script src="src/main-game-loop-input.js"></script>
+</body>
+</html>

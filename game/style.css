@@ -1,0 +1,45 @@
+/* EMBERKICK stage: letterboxed 1280x720 canvas, night-stadium page backdrop. */
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: radial-gradient(1200px 700px at 50% -10%, #2b1055 0%, #0b1026 55%, #05070f 100%);
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #e8f1ff;
+}
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+}
+#game {
+  width: min(1280px, 98vw);
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border-radius: 14px;
+  border: 2px solid rgba(255, 183, 3, 0.55);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), 0 0 44px rgba(255, 90, 42, 0.22);
+  background: #0b1026;
+}
+#fallback {
+  margin: 0;
+  font-size: 13px;
+  color: #9fb6d8;
+  text-align: center;
+}
+@media (max-width: 760px) {
+  #stage {
+    padding: 6px;
+  }
+  #fallback {
+    font-size: 11px;
+  }
+}
